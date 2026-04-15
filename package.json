@@ -1,0 +1,19 @@
+{
+  "name": "carddav-contacts-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "openclaw": {
+    "extensions": ["./index.js"],
+    "compat": {
+      "pluginApi": ">=2026.3.24-beta.2",
+      "minGatewayVersion": ">=2026.3.24-beta.2"
+    }
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.41",
+    "dotenv": "^16.4.5",
+    "fast-xml-parser": "^4.5.3",
+    "openclaw": "*"
+  }
+}

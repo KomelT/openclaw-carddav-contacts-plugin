@@ -1,0 +1,16 @@
+{
+  "id": "carddav-contacts",
+  "name": "CardDAV Contacts",
+  "description": "Read-only CardDAV contacts plugin with connection test, address book listing, and contact search.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "url": { "type": "string" },
+      "username": { "type": "string" },
+      "password": { "type": "string" },
+      "addressbook": { "type": "string" },
+      "provider": { "type": "string" }
+    }
+  }
+}
